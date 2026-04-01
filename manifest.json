@@ -1,0 +1,21 @@
+{
+  "name": "Generador Informe R-SN020",
+  "short_name": "Inf. R-SN020",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1b365d",
+  "description": "Generador de informes de mantenimiento",
+  "icons": [
+    {
+      "src": "logo192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
